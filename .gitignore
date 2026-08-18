@@ -68,3 +68,4 @@ venv.bak/
 # Ignore all analysis_results folders
 analysis_results/**
 /power_test_results
+.venv/
